@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OneShopINTL - Minecraft Server</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to OneShopINTL</h1>
+        <div id="user-section">
+            <input type="text" id="email" placeholder="Enter your email" />
+            <input type="text" id="phone" placeholder="Enter your phone" />
+            <button onclick="login()">Login</button>
+            <button onclick="logout()">Logout</button>
+        </div>
+
+        <div id="owner-panel" class="hidden">
+            <h2>Owner Panel</h2>
+            <button onclick="addPremium()">Add Premium</button>
+            <input type="text" placeholder="Server IP" id="server-ip" />
+            <input type="text" placeholder="Discord Invite Link" id="discord-link" />
+        </div>
+
+        <div id="user-panel" class="hidden">
+            <h2>Buy Premium Access</h2>
+            <p>Only Rs.500 via JazzCash/EasyPaisa</p>
+            <button onclick="buyPremium()">Buy Now</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>Follow us on <a href="#" id="discord-anchor" target="_blank">Discord</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
